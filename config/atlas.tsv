@@ -1,0 +1,23 @@
+cluster	label	celltype
+0	Mesenchymal progenitors 1	Mesenchymal stromal cells
+1	T cells 1	T cells
+2	Osteoblasts 1	Mesenchymal stromal cells
+3	Osteoblasts 2	Mesenchymal stromal cells
+4	Fibroblasts	Mesenchymal stromal cells
+5	Ciliated cells 1	Ciliated cells
+6	Ciliated cells 2	Ciliated cells
+7	Endothelial cells	Endothelial cells
+8	Macrophages 1	Macrophages
+9	Basal cells 1	Basal cells
+10	Macrophages 2	Macrophages
+11	Osteocytes	Mesenchymal stromal cells
+12	B cells	B cells
+13	Adipocytes	Adipocytes
+14	Osteoclasts 1	Osteoclasts
+15	Osteoclasts 2	Osteoclasts
+16	Mast cells	Mast cells
+17	Ciliated cells 3	Ciliated cells
+18	Cycling cells	Cycling cells
+19	Mesenchymal progenitors 2	Mesenchymal stromal cells
+20	T cells 2	T cells
+21	Basal cells 2	Basal cells

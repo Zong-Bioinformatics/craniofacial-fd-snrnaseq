@@ -1,0 +1,7 @@
+sample	group	matrix_dir	min_features	max_features	min_counts	max_counts	max_mt	doublet_rate
+S01	case	inputs/S01	400	5000	500	15000	5	0.15
+S02	case	inputs/S02	500	7000	600	25000	5	0.15
+S03	case	inputs/S03	500	8000	600	35000	5	0.15
+S04	reference	inputs/S04	500	6000	600	18000	5	0.15
+S05	reference	inputs/S05	500	6000	600	22000	5	0.15
+S06	reference	inputs/S06	500	6000	600	18000	5	0.15

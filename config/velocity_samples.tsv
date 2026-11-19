@@ -1,0 +1,7 @@
+sample	cellranger_dir	loom
+S01	inputs/S01	inputs/S01.loom
+S02	inputs/S02	inputs/S02.loom
+S03	inputs/S03	inputs/S03.loom
+S04	inputs/S04	inputs/S04.loom
+S05	inputs/S05	inputs/S05.loom
+S06	inputs/S06	inputs/S06.loom

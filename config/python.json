@@ -1,0 +1,98 @@
+{
+  "scarches": {
+    "reference": "inputs/stroma.h5ad",
+    "queries": "config/queries.tsv",
+    "output": "outputs/scarches",
+    "seed": 42,
+    "batch_key": "sample",
+    "labels_key": "clusters",
+    "exclude_clusters": [
+      "Common mesenchymal progenitors",
+      "Fibroblasts 4",
+      "Smooth muscle cells"
+    ],
+    "guided_query": true,
+    "anchor_gene": "",
+    "anchor_label": "Target mesenchymal cells",
+    "anchor_quantile": 99.95,
+    "accelerator": "cpu",
+    "query_epochs": 100
+  },
+  "velocity": {
+    "samples": "config/velocity_samples.tsv",
+    "output": "outputs/velocity",
+    "seed": 42,
+    "workers": 1,
+    "run_velocyto": false,
+    "gtf": "inputs/annotation.gtf",
+    "mode": "dynamical",
+    "potency_key": "CytoTRACE2_Score",
+    "datasets": [
+      {
+        "name": "stroma",
+        "h5ad": "inputs/stroma.h5ad",
+        "pseudotime": "inputs/stroma_pseudotime.csv",
+        "terminals": {
+          "Osteoblasts": {
+            "column": "celltype",
+            "values": [
+              "Osteoblasts"
+            ]
+          },
+          "Fibroblasts": {
+            "column": "celltype",
+            "values": [
+              "Fibroblasts"
+            ]
+          },
+          "Target mesenchymal cells": {
+            "column": "clusters",
+            "values": [
+              "Target mesenchymal cells"
+            ]
+          }
+        }
+      },
+      {
+        "name": "lineage",
+        "h5ad": "inputs/lineage.h5ad",
+        "pseudotime": "inputs/lineage_pseudotime.csv",
+        "terminals": {
+          "Matrix-secreting osteoblasts": {
+            "column": "clusters",
+            "values": [
+              "Matrix-secreting osteoblasts"
+            ]
+          },
+          "Osteocytes": {
+            "column": "clusters",
+            "values": [
+              "Osteocytes"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "celloracle": {
+    "h5ad": "inputs/lineage.h5ad",
+    "motifs": "outputs/pyscenic/motifs.csv",
+    "velocity": "outputs/velocity/lineage/velocity.h5ad",
+    "output": "outputs/celloracle",
+    "target_gene": "",
+    "workers": 1,
+    "seed": 2026
+  },
+  "pyscenic": {
+    "h5ad": "inputs/lineage.h5ad",
+    "tf_list": "inputs/tf_list.txt",
+    "motif_annotations": "inputs/motifs.tbl",
+    "rankings": [
+      "inputs/rankings.feather"
+    ],
+    "output": "outputs/pyscenic",
+    "workers": 4,
+    "memory_per_worker": "4.5GB",
+    "seed": 2026
+  }
+}

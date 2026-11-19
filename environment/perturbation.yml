@@ -1,0 +1,20 @@
+name: perturbation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.20
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==1.5.3
+      - scipy==1.15.2
+      - anndata==0.10.8
+      - scanpy==1.11.0
+      - celloracle==0.20.0
+      - velocyto==0.17.17
+      - loompy==3.0.8
+      - h5py==3.16.0
+      - numba==0.66.0
+      - scikit-learn==1.5.2
+      - gimmemotifs==0.17.2
+      - setuptools==69.5.1

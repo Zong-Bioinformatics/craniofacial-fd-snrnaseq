@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this analysis archive and its associated manuscript when reusing the workflows."
+type: software
+title: "Craniofacial fibrous dysplasia single-nucleus analysis workflows"
+version: 1.0.0
+authors:
+  - family-names: Zong
+    given-names: Zirui
+  - family-names: Li
+    given-names: Jingya
+  - family-names: Wu
+    given-names: Xiangbing
+  - family-names: Liu
+    given-names: Ziyang
+  - family-names: Gu
+    given-names: Anqi
+  - family-names: Zhou
+    given-names: Chuang
+  - family-names: Pan
+    given-names: Zhaocheng
+  - family-names: Lin
+    given-names: Kaili
+  - family-names: Ge
+    given-names: Qing
+  - family-names: Dai
+    given-names: Jiewen
+  - family-names: Liu
+    given-names: Jiaqiang
